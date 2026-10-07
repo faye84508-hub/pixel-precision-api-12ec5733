@@ -1,4 +1,4 @@
-import { MessageCircle } from "lucide-react";
+import { MapPin, MessageCircle } from "lucide-react";
 import { Logo } from "./Logo";
 import { SITE, waLink } from "@/config/site";
 
