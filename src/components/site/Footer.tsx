@@ -20,6 +20,7 @@ export function Footer() {
           <Logo light />
           <p className="font-display mt-6 text-2xl italic text-ink-foreground/90">{SITE.slogan}</p>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-ink-foreground/60">« {SITE.tagline} »</p>
+          <p className="mt-5 flex items-center gap-2 text-sm font-semibold text-ink-foreground/80"><MapPin className="h-4 w-4 text-primary" /> {SITE.locationFull}</p>
         </div>
         <div>
           <p className="eyebrow !text-primary">Navigation</p>
