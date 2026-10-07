@@ -9,6 +9,8 @@ export const SITE = {
   name: "RZ Business",
   slogan: "Le choix des connaisseurs.",
   tagline: "Vente en gros & au détail • Commande rapide • Livraison partout au Sénégal et en Afrique",
+  location: "Diamniadio",
+  locationFull: "Diamniadio, Sénégal",
   phoneDisplay: "+221 77 010 52 04",
   phoneTech: "221770105204",
   defaultWhatsappMessage: "Bonjour RZ Business 👋, je souhaite passer une commande.",

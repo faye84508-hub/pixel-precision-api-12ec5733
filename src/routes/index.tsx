@@ -90,6 +90,7 @@ function Hero() {
           </h1>
           <p className="font-display mt-4 text-3xl italic text-ink-foreground/90 md:text-4xl">Le choix des connaisseurs.</p>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-foreground/75 md:text-lg">« {SITE.tagline} »</p>
+          <p className="mt-5 flex items-center gap-2 text-sm font-semibold text-ink-foreground/80"><MapPin className="h-4 w-4 text-primary" /> {SITE.locationFull}</p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <Link to="/commande" className="btn-gold">Acheter maintenant</Link>
             <a href="#produits" className="btn-ghost-light">Découvrir nos produits</a>
@@ -269,6 +270,7 @@ function Delivery() {
           <p className="eyebrow !text-primary">Livraison</p>
           <h2 className="mt-4 text-4xl font-semibold leading-[1.05] md:text-6xl">Livraison partout au Sénégal et en Afrique</h2>
           <p className="mt-6 max-w-lg text-ink-foreground/70">« Où que vous soyez, RZ Business vous accompagne avec des solutions de livraison adaptées à votre destination. »</p>
+          <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-primary/40 px-4 py-2 text-sm font-semibold text-primary"><MapPin className="h-4 w-4" /> Expédition depuis {SITE.location}</p>
           <div className="mt-10 grid gap-4 sm:grid-cols-2">
             <div className="rounded-2xl border border-ink-foreground/15 p-6"><p className="text-3xl">🇸🇳</p><p className="font-display mt-3 text-2xl">Sénégal</p><p className="text-sm text-ink-foreground/60">Dakar, banlieue et régions</p></div>
             <div className="rounded-2xl border border-ink-foreground/15 p-6"><Globe2 className="h-8 w-8 text-primary" /><p className="font-display mt-3 text-2xl">Afrique</p><p className="text-sm text-ink-foreground/60">Selon votre destination</p></div>
@@ -342,6 +344,7 @@ const FAQ = [
   { q: "Quels types d'œufs proposez-vous ?", a: "Nous proposons des œufs frais rouges et blancs : la tablette de 30 œufs blancs à 2 500 FCFA, les plateaux de 30, les lots de 2 plateaux et les cartons de 300 ou 360 œufs." },
   { q: "Puis-je commander en gros ?", a: "Oui. Nos cartons de 10 plateaux (300 œufs) et cartons professionnels (360 œufs) sont pensés pour les revendeurs et professionnels. Demandez un devis pour de grandes quantités." },
   { q: "Puis-je commander au détail ?", a: "Oui, vous pouvez commander dès un plateau de 30 œufs." },
+  { q: "Où êtes-vous situés ?", a: `Nous sommes basés à ${SITE.locationFull}, et nous livrons partout au Sénégal et en Afrique.` },
   { q: "Livrez-vous au Sénégal ?", a: "Oui, nous livrons partout au Sénégal : Dakar, banlieue et régions." },
   { q: "Livrez-vous en Afrique ?", a: "Oui, nous proposons des solutions de livraison adaptées à votre destination en Afrique. Contactez-nous sur WhatsApp pour connaître les conditions." },
   { q: "Quels moyens de paiement acceptez-vous ?", a: `Wave et Orange Money, au ${SITE.phoneDisplay}.` },
@@ -375,6 +378,7 @@ function Faq() {
 
 function Contact() {
   const rows = [
+    { icon: MapPin, t: SITE.locationFull },
     { icon: Smartphone, t: SITE.phoneDisplay },
     { icon: MessageCircle, t: "WhatsApp" },
     { icon: Handshake, t: "Wave • Orange Money" },
